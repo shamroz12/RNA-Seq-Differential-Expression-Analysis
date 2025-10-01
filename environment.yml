@@ -1,0 +1,12 @@
+name: rnaseq
+channels:
+  - defaults
+  - bioconda
+  - conda-forge
+dependencies:
+  - r-base=4.3.1
+  - bioconductor-deseq2=1.40.2
+  - bioconductor-clusterprofiler=4.8.3
+  - bioconductor-org.hs.eg.db=3.17.0
+  - r-ggplot2=3.4.2
+  - r-pheatmap=1.0.12
